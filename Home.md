@@ -7,8 +7,12 @@ Here is my text.
 |Col1text|wefwef|ewfjwefj|
 |fefwe|ewfwe|wefewfew|
 
+
+
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the treminoAI wiki!
+
+[hugochin0803@gmail.com](mailto:hugochin@gmail.com)
