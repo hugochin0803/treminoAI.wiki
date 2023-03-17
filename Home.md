@@ -7,7 +7,7 @@ Here is my text.
 |Col1text|wefwef|ewfjwefj|
 |fefwe|ewfwe|wefewfew|
 
-![](images.jpg)
+![](https://github.com/hugochin0803/treminoAI/blob/main/images.jpg?raw=true)
 
 ## Heading 2
 
