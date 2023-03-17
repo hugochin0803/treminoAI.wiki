@@ -1,5 +1,7 @@
-# Heading 1
+# Table of Contents
+1. [My Topic Title](#Heading-3)
 
+# Heading 1
 Here is my text.
 
 |col1|col2|col3|
